@@ -10,3 +10,5 @@ The "Deck Score" system is used as a basic way of automatically generating a car
 ## Additional Notes
 * Running the program for the first time will attempt to generate an "Output" folder on the current directory of the application.  If one already exists, the deck lists will be generated to there.
 * When using a Deck Score greater than 0, the decks that do not meet the criteria will not generate text files, but they will still be counted towards the number of decks generated (found in the "ListTotal.txt" output file).
+
+### No Generative AI/LLM was used when making this project.
